@@ -124,7 +124,7 @@ Add the package to your `Package.swift`, then depend on `NookApp` (and
 `NookComponents` if you want the add-ons):
 
 ```swift
-.package(url: "https://github.com/twinkling-reality/opennook", from: "0.4.0"),
+.package(url: "https://github.com/twinkling-reality/opennook", from: "0.5.0"),
 ```
 
 In Xcode: File -> Add Package Dependencies, paste the same URL. Full
@@ -253,8 +253,7 @@ OpenNook's APIs require runtime exceptions. The checklist in full:
 - [README media](docs/images/README.md) - how the images above are made
 - [Contributing](CONTRIBUTING.md)
 - Swift Package Index:
-  [package page](https://swiftpackageindex.com/twinkling-reality/opennook) ·
-  [generated documentation](https://swiftpackageindex.com/twinkling-reality/opennook/documentation)
+  [package page](https://swiftpackageindex.com/twinkling-reality/opennook)
 
 ## Licensing
 
