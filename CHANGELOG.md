@@ -6,6 +6,8 @@ to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-31
+
 ### Added
 
 - Shared elements. `nookSharedElement(_:style:)` marks a view in the compact pill, the
@@ -407,7 +409,9 @@ to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   so `@FocusState` turns `false` and anything held open by it lets go.
 - Inside companion content, `\.nookChromeBackdrop` is the backdrop companions inherit,
   which is the chrome's own unless `Nook.companionBackdrop` is set.
-- The GitHub repository moved to [twinkling-reality/opennook](https://github.com/twinkling-reality/opennook) (organization rename from `twinkling-reality`). Update your Swift package URL; GitHub redirects the old `twinkling-reality/opennook` path.
+- The GitHub repository moved to [twinkling-reality/opennook](https://github.com/twinkling-reality/opennook) from `athledev-labs/opennook`,
+  because the organization changed its name. Update your Swift package URL: the old one only
+  redirects for now.
 
 
 - The top bar's collapsed leading cluster (shown in Settings and while a module
@@ -679,7 +683,8 @@ GitHub.
 Initial public release. See the
 [v0.1.0 release](https://github.com/twinkling-reality/opennook/releases) on GitHub.
 
-[Unreleased]: https://github.com/twinkling-reality/opennook/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/twinkling-reality/opennook/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/twinkling-reality/opennook/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/twinkling-reality/opennook/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/twinkling-reality/opennook/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/twinkling-reality/opennook/compare/v0.2.0...v0.3.0
