@@ -17,6 +17,8 @@
     "sharp": "^0.35.4"
   },
   "overrides": {
-    "esbuild": "^0.28.1"
+    "esbuild": "^0.28.1",
+    "domutils": "^4.0.3",
+    "css-what": "^8.0.1"
   }
 }
